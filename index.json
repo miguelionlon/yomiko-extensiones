@@ -4,12 +4,12 @@
     {
       "name": "AnimeAV1",
       "pkg": "app.yomiko.extension.es.animeav1",
-      "apk": "apk/app.yomiko.extension.es.animeav1-v2.1.apk",
-      "version": "2.1",
-      "code": 1,
+      "apk": "apk/app.yomiko.extension.es.animeav1-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "abdcf4632a8d408074865d0e5b0a091ecd44177b2bab160eab3d6b9943da80f2",
+      "sha256": "79c8ca22ca26218325fe46813aa8370acf3ce5f67fc7b90d3c4959c973cb5b6c",
       "sources": [
         {
           "name": "AnimeAV1",
@@ -21,12 +21,12 @@
     {
       "name": "AnimeFLV",
       "pkg": "app.yomiko.extension.es.animeflv",
-      "apk": "apk/app.yomiko.extension.es.animeflv-v2.1.apk",
-      "version": "2.1",
-      "code": 1,
+      "apk": "apk/app.yomiko.extension.es.animeflv-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "5577b09d305fc838d70f1541c9852f1167f46e2af089281f9da86ce374e43d50",
+      "sha256": "ebfe40387dc814cc2c9eb4286550319e3b6081bbaba236165af13e0f9fcb940a",
       "sources": [
         {
           "name": "AnimeFLV",
@@ -38,12 +38,12 @@
     {
       "name": "Cuevana3",
       "pkg": "app.yomiko.extension.es.cuevana3n",
-      "apk": "apk/app.yomiko.extension.es.cuevana3n-v2.1.apk",
-      "version": "2.1",
-      "code": 1,
+      "apk": "apk/app.yomiko.extension.es.cuevana3n-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "031ed307ec895bd8aad2cd06368d3efadaa8216e6ca76e68d1d86bf1834c9187",
+      "sha256": "ad7170cf08a3bed8aea6b67242c0f57556dc9b81edb43beda253550c1cd73683",
       "sources": [
         {
           "name": "Cuevana3",
@@ -106,12 +106,12 @@
     {
       "name": "HentaiLA (.com)",
       "pkg": "app.yomiko.extension.es.hentailacom",
-      "apk": "apk/app.yomiko.extension.es.hentailacom-v2.3.apk",
-      "version": "2.3",
-      "code": 3,
+      "apk": "apk/app.yomiko.extension.es.hentailacom-v2.4.apk",
+      "version": "2.4",
+      "code": 4,
       "lib": 2,
       "nsfw": true,
-      "sha256": "4efd0ef956b5511e77418ac93cbccfe7b65eaf60b836156d17a8d3b4f38957ed",
+      "sha256": "805c9dd0433d98aff16a748ba47e8151801565d0bd92c16180c1a62390eb8415",
       "sources": [
         {
           "name": "HentaiLA.com",
@@ -225,12 +225,12 @@
     {
       "name": "TioAnime",
       "pkg": "app.yomiko.extension.es.tioanime",
-      "apk": "apk/app.yomiko.extension.es.tioanime-v2.1.apk",
-      "version": "2.1",
-      "code": 1,
+      "apk": "apk/app.yomiko.extension.es.tioanime-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "d0e370ad5ea575bfe86aaf92ae7ad2ef3566a3bea521838185073851dc4e2db0",
+      "sha256": "f9410db3a2e8ebb8a406011888ca7b63f69b25051823aaefaa0d11268fd5fd05",
       "sources": [
         {
           "name": "TioAnime",
@@ -242,12 +242,12 @@
     {
       "name": "TioHentai",
       "pkg": "app.yomiko.extension.es.tiohentai",
-      "apk": "apk/app.yomiko.extension.es.tiohentai-v2.1.apk",
-      "version": "2.1",
-      "code": 1,
+      "apk": "apk/app.yomiko.extension.es.tiohentai-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
       "lib": 2,
       "nsfw": true,
-      "sha256": "a1b57d98c11209a59bc1504c9b2fcaf8ac5e4f52cb55be5290cd785354b63530",
+      "sha256": "49739af8e59cca59aaa6c604a9bad75b795ee4009a9863c415faf690fbd37ffe",
       "sources": [
         {
           "name": "TioHentai",
