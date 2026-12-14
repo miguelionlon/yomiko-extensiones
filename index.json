@@ -53,6 +53,23 @@
       ]
     },
     {
+      "name": "AnimeYT",
+      "pkg": "app.yomiko.extension.es.animeyt",
+      "apk": "apk/app.yomiko.extension.es.animeyt-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "242e354aaeb0a285ed87938cfd29bec8364a60b202f903bdc6caa7643b0adee4",
+      "sources": [
+        {
+          "name": "AnimeYT",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
       "name": "Cuevana3",
       "pkg": "app.yomiko.extension.es.cuevana3n",
       "apk": "apk/app.yomiko.extension.es.cuevana3n-v2.2.apk",
