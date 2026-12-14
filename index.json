@@ -2,6 +2,23 @@
   "name": "Yomiko — extensiones de manga y anime",
   "extensions": [
     {
+      "name": "AnimeFLV",
+      "pkg": "app.yomiko.extension.es.animeflv",
+      "apk": "apk/app.yomiko.extension.es.animeflv-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "5577b09d305fc838d70f1541c9852f1167f46e2af089281f9da86ce374e43d50",
+      "sources": [
+        {
+          "name": "AnimeFLV",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
       "name": "Dragon Translation",
       "pkg": "app.yomiko.extension.es.dragontranslation",
       "apk": "apk/app.yomiko.extension.es.dragontranslation-v2.3.apk",
@@ -149,6 +166,40 @@
       "sources": [
         {
           "name": "Pornhub",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
+      "name": "TioAnime",
+      "pkg": "app.yomiko.extension.es.tioanime",
+      "apk": "apk/app.yomiko.extension.es.tioanime-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "d0e370ad5ea575bfe86aaf92ae7ad2ef3566a3bea521838185073851dc4e2db0",
+      "sources": [
+        {
+          "name": "TioAnime",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
+      "name": "TioHentai",
+      "pkg": "app.yomiko.extension.es.tiohentai",
+      "apk": "apk/app.yomiko.extension.es.tiohentai-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": true,
+      "sha256": "a1b57d98c11209a59bc1504c9b2fcaf8ac5e4f52cb55be5290cd785354b63530",
+      "sources": [
+        {
+          "name": "TioHentai",
           "lang": "es",
           "kind": "anime"
         }
