@@ -36,6 +36,23 @@
       ]
     },
     {
+      "name": "Anime-JL",
+      "pkg": "app.yomiko.extension.es.animejl",
+      "apk": "apk/app.yomiko.extension.es.animejl-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "e78c1ade80017e3379c6c4eb1dc17b6190e1c0d9b33da5a01e6bf9dfed7bc3d7",
+      "sources": [
+        {
+          "name": "Anime-JL",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
       "name": "Cuevana3",
       "pkg": "app.yomiko.extension.es.cuevana3n",
       "apk": "apk/app.yomiko.extension.es.cuevana3n-v2.2.apk",
