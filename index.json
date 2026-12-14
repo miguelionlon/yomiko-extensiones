@@ -240,6 +240,23 @@
       ]
     },
     {
+      "name": "PelisForte",
+      "pkg": "app.yomiko.extension.es.pelisforte",
+      "apk": "apk/app.yomiko.extension.es.pelisforte-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "3d4d0d8d42280b5174c05d5ce1fc95597e5d5e976469d49a369d4fb56dcada7d",
+      "sources": [
+        {
+          "name": "PelisForte",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
       "name": "Pornhub (es)",
       "pkg": "app.yomiko.extension.es.pornhub",
       "apk": "apk/app.yomiko.extension.es.pornhub-v2.2.apk",
