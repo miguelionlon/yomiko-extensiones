@@ -2,6 +2,23 @@
   "name": "Yomiko — extensiones de manga y anime",
   "extensions": [
     {
+      "name": "AnimeAV1",
+      "pkg": "app.yomiko.extension.es.animeav1",
+      "apk": "apk/app.yomiko.extension.es.animeav1-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "abdcf4632a8d408074865d0e5b0a091ecd44177b2bab160eab3d6b9943da80f2",
+      "sources": [
+        {
+          "name": "AnimeAV1",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
       "name": "AnimeFLV",
       "pkg": "app.yomiko.extension.es.animeflv",
       "apk": "apk/app.yomiko.extension.es.animeflv-v2.1.apk",
@@ -13,6 +30,23 @@
       "sources": [
         {
           "name": "AnimeFLV",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
+      "name": "Cuevana3",
+      "pkg": "app.yomiko.extension.es.cuevana3n",
+      "apk": "apk/app.yomiko.extension.es.cuevana3n-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "031ed307ec895bd8aad2cd06368d3efadaa8216e6ca76e68d1d86bf1834c9187",
+      "sources": [
+        {
+          "name": "Cuevana3",
           "lang": "es",
           "kind": "anime"
         }
