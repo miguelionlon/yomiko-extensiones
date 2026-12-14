@@ -121,6 +121,23 @@
       ]
     },
     {
+      "name": "LectorTMO",
+      "pkg": "app.yomiko.extension.es.lectortmo",
+      "apk": "apk/app.yomiko.extension.es.lectortmo-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "a4545e9e0a3ff14a3561f303951137533378d63412c0d6684d7a9c2fb19bfa33",
+      "sources": [
+        {
+          "name": "LectorTMO",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
       "name": "LeerCapitulo",
       "pkg": "app.yomiko.extension.es.leercapitulo",
       "apk": "apk/app.yomiko.extension.es.leercapitulo-v2.2.apk",
@@ -251,6 +268,23 @@
       "sources": [
         {
           "name": "Webtoons",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "ZonaTMO",
+      "pkg": "app.yomiko.extension.es.zonatmo",
+      "apk": "apk/app.yomiko.extension.es.zonatmo-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "efba348c9f057353df8762c82e8e5624201ddd8feae04e1fc0331514317813f5",
+      "sources": [
+        {
+          "name": "ZonaTMO",
           "lang": "es",
           "kind": "manga"
         }
