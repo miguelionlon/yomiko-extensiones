@@ -38,12 +38,12 @@
     {
       "name": "Anime-JL",
       "pkg": "app.yomiko.extension.es.animejl",
-      "apk": "apk/app.yomiko.extension.es.animejl-v2.1.apk",
-      "version": "2.1",
-      "code": 1,
+      "apk": "apk/app.yomiko.extension.es.animejl-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "e78c1ade80017e3379c6c4eb1dc17b6190e1c0d9b33da5a01e6bf9dfed7bc3d7",
+      "sha256": "3e6a354441c77e8029f3bce7a68c2d25b524d2598379e4726653b89e49265a1d",
       "sources": [
         {
           "name": "Anime-JL",
@@ -64,23 +64,6 @@
       "sources": [
         {
           "name": "AnimeYT",
-          "lang": "es",
-          "kind": "anime"
-        }
-      ]
-    },
-    {
-      "name": "Cuevana3",
-      "pkg": "app.yomiko.extension.es.cuevana3n",
-      "apk": "apk/app.yomiko.extension.es.cuevana3n-v2.2.apk",
-      "version": "2.2",
-      "code": 2,
-      "lib": 2,
-      "nsfw": false,
-      "sha256": "ad7170cf08a3bed8aea6b67242c0f57556dc9b81edb43beda253550c1cd73683",
-      "sources": [
-        {
-          "name": "Cuevana3",
           "lang": "es",
           "kind": "anime"
         }
@@ -240,23 +223,6 @@
       ]
     },
     {
-      "name": "PelisForte",
-      "pkg": "app.yomiko.extension.es.pelisforte",
-      "apk": "apk/app.yomiko.extension.es.pelisforte-v2.1.apk",
-      "version": "2.1",
-      "code": 1,
-      "lib": 2,
-      "nsfw": false,
-      "sha256": "3d4d0d8d42280b5174c05d5ce1fc95597e5d5e976469d49a369d4fb56dcada7d",
-      "sources": [
-        {
-          "name": "PelisForte",
-          "lang": "es",
-          "kind": "anime"
-        }
-      ]
-    },
-    {
       "name": "Pornhub (es)",
       "pkg": "app.yomiko.extension.es.pornhub",
       "apk": "apk/app.yomiko.extension.es.pornhub-v2.2.apk",
@@ -268,40 +234,6 @@
       "sources": [
         {
           "name": "Pornhub",
-          "lang": "es",
-          "kind": "anime"
-        }
-      ]
-    },
-    {
-      "name": "TioAnime",
-      "pkg": "app.yomiko.extension.es.tioanime",
-      "apk": "apk/app.yomiko.extension.es.tioanime-v2.2.apk",
-      "version": "2.2",
-      "code": 2,
-      "lib": 2,
-      "nsfw": false,
-      "sha256": "f9410db3a2e8ebb8a406011888ca7b63f69b25051823aaefaa0d11268fd5fd05",
-      "sources": [
-        {
-          "name": "TioAnime",
-          "lang": "es",
-          "kind": "anime"
-        }
-      ]
-    },
-    {
-      "name": "TioHentai",
-      "pkg": "app.yomiko.extension.es.tiohentai",
-      "apk": "apk/app.yomiko.extension.es.tiohentai-v2.2.apk",
-      "version": "2.2",
-      "code": 2,
-      "lib": 2,
-      "nsfw": true,
-      "sha256": "49739af8e59cca59aaa6c604a9bad75b795ee4009a9863c415faf690fbd37ffe",
-      "sources": [
-        {
-          "name": "TioHentai",
           "lang": "es",
           "kind": "anime"
         }
