@@ -1,0 +1,175 @@
+{
+  "name": "Yomiko — extensiones de manga y anime",
+  "extensions": [
+    {
+      "name": "Dragon Translation",
+      "pkg": "app.yomiko.extension.es.dragontranslation",
+      "apk": "apk/app.yomiko.extension.es.dragontranslation-v2.3.apk",
+      "version": "2.3",
+      "code": 3,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "c45e32d265b1bead1a35af1133b5b10e52463c43f124dc8c609de68471c901e8",
+      "sources": [
+        {
+          "name": "Dragon Translation",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "Hades no Fansub",
+      "pkg": "app.yomiko.extension.es.hades",
+      "apk": "apk/app.yomiko.extension.es.hades-v2.3.apk",
+      "version": "2.3",
+      "code": 3,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "b5be13c8ccab2ed553a7fac549e057b9fbf3a14002e657da22ba37454925796f",
+      "sources": [
+        {
+          "name": "Hades no Fansub",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "3Hentai",
+      "pkg": "app.yomiko.extension.es.hentai3",
+      "apk": "apk/app.yomiko.extension.es.hentai3-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": true,
+      "sha256": "4fa95d96158ca217220e2db802dc6cda729bb32b413803f39abda620de9066e4",
+      "sources": [
+        {
+          "name": "3Hentai",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "HentaiLA (.com)",
+      "pkg": "app.yomiko.extension.es.hentailacom",
+      "apk": "apk/app.yomiko.extension.es.hentailacom-v2.3.apk",
+      "version": "2.3",
+      "code": 3,
+      "lib": 2,
+      "nsfw": true,
+      "sha256": "4efd0ef956b5511e77418ac93cbccfe7b65eaf60b836156d17a8d3b4f38957ed",
+      "sources": [
+        {
+          "name": "HentaiLA.com",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
+      "name": "LeerCapitulo",
+      "pkg": "app.yomiko.extension.es.leercapitulo",
+      "apk": "apk/app.yomiko.extension.es.leercapitulo-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "3203096b82379646bb967ad7ee9822b756bb27db9feac3bc43dd91b5c1ad8591",
+      "sources": [
+        {
+          "name": "LeerCapitulo",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "ManhwaWeb",
+      "pkg": "app.yomiko.extension.es.manhwaweb",
+      "apk": "apk/app.yomiko.extension.es.manhwaweb-v2.6.apk",
+      "version": "2.6",
+      "code": 6,
+      "lib": 2,
+      "nsfw": true,
+      "sha256": "41611122d30d4c84ba66a9745ffe115d85da085613326f5d88a350f0eee05be3",
+      "sources": [
+        {
+          "name": "ManhwaWeb",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "NovelCool",
+      "pkg": "app.yomiko.extension.es.novelcool",
+      "apk": "apk/app.yomiko.extension.es.novelcool-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "1fced2d5b91c1187b1afcabe4863cc2c77237fdadfb43fb3508b3f5678b24d4d",
+      "sources": [
+        {
+          "name": "NovelCool",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "Olympus Scanlation",
+      "pkg": "app.yomiko.extension.es.olympus",
+      "apk": "apk/app.yomiko.extension.es.olympus-v2.1.apk",
+      "version": "2.1",
+      "code": 1,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "1ab26ad19a2684264d4936960e39eaa5f3a74b09ac2364fac7275ee5d2d976e9",
+      "sources": [
+        {
+          "name": "Olympus Scanlation",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    },
+    {
+      "name": "Pornhub (es)",
+      "pkg": "app.yomiko.extension.es.pornhub",
+      "apk": "apk/app.yomiko.extension.es.pornhub-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
+      "lib": 2,
+      "nsfw": true,
+      "sha256": "76df4da5ca02e4f654b6be001c6573bef973e713017909705ddc1b4eaf27572d",
+      "sources": [
+        {
+          "name": "Pornhub",
+          "lang": "es",
+          "kind": "anime"
+        }
+      ]
+    },
+    {
+      "name": "Webtoons",
+      "pkg": "app.yomiko.extension.es.webtoons",
+      "apk": "apk/app.yomiko.extension.es.webtoons-v2.2.apk",
+      "version": "2.2",
+      "code": 2,
+      "lib": 2,
+      "nsfw": false,
+      "sha256": "0aac8d8ad32671a0e858fbeaf433fbee92abea513905d84f7f755be9d2987c8e",
+      "sources": [
+        {
+          "name": "Webtoons",
+          "lang": "es",
+          "kind": "manga"
+        }
+      ]
+    }
+  ]
+}
