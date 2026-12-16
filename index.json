@@ -1,5 +1,5 @@
 {
-  "name": "Yomiko — extensiones de manga y anime",
+  "name": "Kitsuyomi — extensiones de manga y anime",
   "extensions": [
     {
       "name": "AnimeAV1",
@@ -9,7 +9,7 @@
       "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "79c8ca22ca26218325fe46813aa8370acf3ce5f67fc7b90d3c4959c973cb5b6c",
+      "sha256": "f8b1e62b90b64c955ad11f31b1e33fe0d9661e51e36f6ed88ddbe7d524f03809",
       "sources": [
         {
           "name": "AnimeAV1",
@@ -26,7 +26,7 @@
       "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "ebfe40387dc814cc2c9eb4286550319e3b6081bbaba236165af13e0f9fcb940a",
+      "sha256": "7504e5775e3ec62ce58223c898f14211bef3e24bda7b4a14e18980f11aebe845",
       "sources": [
         {
           "name": "AnimeFLV",
@@ -43,7 +43,7 @@
       "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "3e6a354441c77e8029f3bce7a68c2d25b524d2598379e4726653b89e49265a1d",
+      "sha256": "af5ee31b575c2a598a6b9d7119e035674c32858c2fd5b6d41a0811224ed4c092",
       "sources": [
         {
           "name": "Anime-JL",
@@ -60,7 +60,7 @@
       "code": 1,
       "lib": 2,
       "nsfw": false,
-      "sha256": "242e354aaeb0a285ed87938cfd29bec8364a60b202f903bdc6caa7643b0adee4",
+      "sha256": "29fdabf259b2f9e3f14474b8e771f92e057d7b36c8c58c0b20a1c59114f8367e",
       "sources": [
         {
           "name": "AnimeYT",
@@ -77,7 +77,7 @@
       "code": 3,
       "lib": 2,
       "nsfw": false,
-      "sha256": "c45e32d265b1bead1a35af1133b5b10e52463c43f124dc8c609de68471c901e8",
+      "sha256": "402cbebc9ed85dd870f9ad44f8e0857d24c6f2ee7aa9bbb6589da1a8d5a92646",
       "sources": [
         {
           "name": "Dragon Translation",
@@ -94,7 +94,7 @@
       "code": 3,
       "lib": 2,
       "nsfw": false,
-      "sha256": "b5be13c8ccab2ed553a7fac549e057b9fbf3a14002e657da22ba37454925796f",
+      "sha256": "42c9a777bd3d46424b054d9c10f8718fc9d023daf63a9b0903032d6cc2d72c9f",
       "sources": [
         {
           "name": "Hades no Fansub",
@@ -111,7 +111,7 @@
       "code": 1,
       "lib": 2,
       "nsfw": true,
-      "sha256": "4fa95d96158ca217220e2db802dc6cda729bb32b413803f39abda620de9066e4",
+      "sha256": "e98402c451357287d6571839cc165abfc935cbc0876e45178d5c90266f35370e",
       "sources": [
         {
           "name": "3Hentai",
@@ -128,7 +128,7 @@
       "code": 4,
       "lib": 2,
       "nsfw": true,
-      "sha256": "805c9dd0433d98aff16a748ba47e8151801565d0bd92c16180c1a62390eb8415",
+      "sha256": "9bd78624f7236569e6f15d96ccc23026ea0607619a761845f6e4c5e95d79ac12",
       "sources": [
         {
           "name": "HentaiLA.com",
@@ -145,7 +145,7 @@
       "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "3203096b82379646bb967ad7ee9822b756bb27db9feac3bc43dd91b5c1ad8591",
+      "sha256": "ce08874bf0c6bacdd3c68a81a88331eade74e4085b115ac82175b4dbf7a6677d",
       "sources": [
         {
           "name": "LeerCapitulo",
@@ -162,7 +162,7 @@
       "code": 6,
       "lib": 2,
       "nsfw": true,
-      "sha256": "41611122d30d4c84ba66a9745ffe115d85da085613326f5d88a350f0eee05be3",
+      "sha256": "01880e416921b02d561c20c58615c917743cae3861df99ebdda65998fffc6ea0",
       "sources": [
         {
           "name": "ManhwaWeb",
@@ -179,7 +179,7 @@
       "code": 1,
       "lib": 2,
       "nsfw": false,
-      "sha256": "1fced2d5b91c1187b1afcabe4863cc2c77237fdadfb43fb3508b3f5678b24d4d",
+      "sha256": "f02ef30ef3a484c5b5c7f71c4d41d4a12eff8ae1def4a31a6f75037139948260",
       "sources": [
         {
           "name": "NovelCool",
@@ -196,7 +196,7 @@
       "code": 1,
       "lib": 2,
       "nsfw": false,
-      "sha256": "1ab26ad19a2684264d4936960e39eaa5f3a74b09ac2364fac7275ee5d2d976e9",
+      "sha256": "9f5cf330085e54bf52633e7641106a8b3db497c4bc0c4843162505584e56e2e6",
       "sources": [
         {
           "name": "Olympus Scanlation",
@@ -213,7 +213,7 @@
       "code": 2,
       "lib": 2,
       "nsfw": true,
-      "sha256": "76df4da5ca02e4f654b6be001c6573bef973e713017909705ddc1b4eaf27572d",
+      "sha256": "be00a75116da8743effce3286eb370e394ca1d22f8fcfcf68666d0340f1b9a45",
       "sources": [
         {
           "name": "Pornhub",
@@ -230,7 +230,7 @@
       "code": 2,
       "lib": 2,
       "nsfw": false,
-      "sha256": "0aac8d8ad32671a0e858fbeaf433fbee92abea513905d84f7f755be9d2987c8e",
+      "sha256": "cc751324641ef0ac30233201dc3edd2b9f96ff6ea68d8640ce696cb00471afa1",
       "sources": [
         {
           "name": "Webtoons",
